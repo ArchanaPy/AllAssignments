@@ -1,3 +1,4 @@
+#Program to accept list number and find minimum number using lambda and reduce function
 
 FindMinNum= lambda no1,no2: no1 if(no1<no2) else(no2)
 
